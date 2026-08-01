@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>あめのち プライバシーポリシー</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --rain: #4a6b8a;
+    --text: #2b3440;
+    --muted: #5c6b7a;
+    --bg: #fbfcfd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #dce3ea; --muted: #9fadba; --bg: #14181d; --rain: #8fa9c4; }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+    line-height: 1.9;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+  h1 { font-size: 1.5rem; color: var(--rain); margin-bottom: 0.25rem; }
+  h2 {
+    font-size: 1.05rem;
+    margin-top: 2.2rem;
+    padding-left: 0.6rem;
+    border-left: 4px solid var(--rain);
+  }
+  .updated { color: var(--muted); font-size: 0.85rem; margin-bottom: 2rem; }
+  ul { padding-left: 1.4em; }
+  li { margin: 0.3em 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>あめのち プライバシーポリシー</h1>
+  <p class="updated">最終更新日: 2026-08-02</p>
+
+  <p>「あめのち」（以下「本アプリ」）は、ご夫婦・パートナーとのあいだのできごとを記録するアプリです。本アプリは、利用者のプライバシーを最優先に設計されています。</p>
+
+  <h2>端末の外に出ない情報</h2>
+  <p>以下の情報は、端末内にのみ保存され、サーバーには送信されません。記録の本文・メモ・感情の強さは暗号化されたデータベースに保存されます。</p>
+  <ul>
+    <li>記録の本文（トピック名、メモ、感情の強さ）</li>
+    <li>録音データ</li>
+    <li>記録に添付した写真</li>
+    <li>その他、記録の内容がわかる一切の情報</li>
+  </ul>
+
+  <h2>サーバーに保存される情報</h2>
+  <p>本アプリは、記録が後から書き換えられていないことを確認できるようにするため、次の情報のみをサーバー（Google Firebase）に保存します。</p>
+  <ul>
+    <li>匿名の利用者ID（メールアドレス・氏名・電話番号とは結びつきません）</li>
+    <li>各記録の内容から計算した値（ハッシュ値。この値から記録の内容を復元することはできません）</li>
+    <li>サーバーが受領した日時</li>
+  </ul>
+
+  <h2>収集しない情報</h2>
+  <ul>
+    <li>氏名、メールアドレス、電話番号</li>
+    <li>位置情報</li>
+    <li>連絡先、他アプリの情報</li>
+    <li>端末内の写真（記録に添付するため利用者が自分で撮影・選択したものを除く。添付した写真も端末内にのみ保存されます）</li>
+    <li>広告のための識別子</li>
+  </ul>
+
+  <h2>データの削除</h2>
+  <p>設定の「すべてのデータを削除」から、端末内のデータとサーバー上の受領記録のすべてを、いつでも完全に削除できます。削除されたデータは復元できません。</p>
+
+  <h2>通知</h2>
+  <p>リマインド通知を有効にした場合も、通知には記録の内容は一切表示されません。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>本ポリシーに関するお問い合わせ先は、ストア掲載ページに記載します。</p>
+</main>
+</body>
+</html>
